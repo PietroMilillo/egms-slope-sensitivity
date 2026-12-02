@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+*.tif
+!tests/data/*.tif
+*.csv
+!examples/*.csv
+.DS_Store
+~$*.docx

@@ -1,0 +1,20 @@
+
+ascending T015 IW3 (incidence 44 deg)
+C = l . s  (negative: downslope motion reads as motion away from the satellite)
+slope       N     NE      E     SE      S     SW      W     NW
+   5    -0.19  -0.63  -0.74  -0.45   0.06   0.51   0.62   0.33
+  10    -0.25  -0.69  -0.80  -0.51   0.00   0.44   0.55   0.26
+  15    -0.31  -0.74  -0.85  -0.56  -0.06   0.37   0.47   0.19
+  20    -0.37  -0.78  -0.89  -0.61  -0.13   0.29   0.39   0.12
+  30    -0.47  -0.86  -0.95  -0.70  -0.25   0.14   0.23  -0.02
+
+descending T095 IW2 (incidence 40 deg)
+C = l . s  (negative: downslope motion reads as motion away from the satellite)
+slope       N     NE      E     SE      S     SW      W     NW
+   5    -0.20   0.28   0.55   0.46   0.06  -0.41  -0.69  -0.60
+  10    -0.26   0.21   0.48   0.39  -0.00  -0.48  -0.75  -0.66
+  15    -0.33   0.14   0.40   0.32  -0.07  -0.54  -0.80  -0.71
+  20    -0.39   0.06   0.32   0.24  -0.14  -0.59  -0.85  -0.77
+  30    -0.50  -0.08   0.16   0.08  -0.27  -0.69  -0.93  -0.85
+ascending T015 IW3 (incidence 44 deg): aspect 180 deg -> C = 0 at slope 10.1 deg
+descending T095 IW2 (incidence 40 deg): aspect 180 deg -> C = 0 at slope 9.7 deg
