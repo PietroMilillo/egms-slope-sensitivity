@@ -60,7 +60,7 @@ Reading Table 1:
 
         V_slope = Σ (C_i · V_i / σ_i²) / Σ (C_i² / σ_i²)        σ_slope = [ Σ (C_i² / σ_i²) ]^(−1/2)
 
-   With equal noise in both geometries, a north-facing slope of 15° goes from |C| of about 0.32 in one geometry to an effective 0.45 with both. EGMS `mean_velocity_std` leaves out the atmospheric phase screen (attribute table of the Product Description), so it underestimates the real error. Use the scatter of stable points around the landslide as a lower bound.
+   With equal noise in both geometries, a north-facing slope of 15° goes from |C| = 0.31 (ascending) or 0.33 (descending) alone to an effective 0.45 with both. EGMS `mean_velocity_std` leaves out the atmospheric phase screen (attribute table of the Product Description), so it underestimates the real error. Use the scatter of stable points around the landslide as a lower bound.
 6. **Report for each landslide**: number of points per geometry, median C per geometry, V_LOS, V_slope with its σ, and which mask, if any, removed it.
 
 ## 4. When is downslope motion a fair assumption in Emilia-Romagna?
