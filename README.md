@@ -4,7 +4,7 @@ How much of a landslide's downslope motion can a radar satellite see, and how do
 
 `egms-slope` computes the sensitivity C of an ascending or descending InSAR geometry to motion along the slope, projects EGMS L2a/L2b point velocities onto the slope with a DEM, masks the points where the projection would only amplify noise, and combines geometries for each landslide polygon.
 
-**Video:** coming soon. The YouTube link will go here when the video is published.
+**Video:** [Why Sentinel-1 is blind to landslides on gentle south-facing slopes](https://youtu.be/4gLlJ0HnYoE) (YouTube, 6:31). Its |C| values on screen come from this package.
 
 **Method note:** [docs/EGMS_along_slope_note.docx](docs/EGMS_along_slope_note.docx) (Word) or [docs/EGMS_along_slope_note.md](docs/EGMS_along_slope_note.md). It explains the geometry, the procedure, and when the along-slope assumption holds, with references. The worked numbers come from Sentinel-1 tracks over Emilia-Romagna, Italy.
 
